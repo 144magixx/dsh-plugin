@@ -10,6 +10,7 @@
 
 | 插件 | 目录 | 用途 | npm 包名 |
 |---|---|---|---|
+| **全权限瘦身 · Full Access Slim** | [full-access-slim](full-access-slim/README.md) | 在全权限且审批关闭时，隐藏模型工具定义中多余的提权参数，避免重复报错（已验证 DSH 0.2.2-rc.5） | `dsh-full-access-slim` |
 | **岔路 · Side Branch** | [side-branch](side-branch/README.md) | 从历史轮次继续，或修改历史提问，在侧栏使用完整原生会话 | `dsh-side-branch` |
 | **会话摘要悬浮框 · Session Summary** | [session-summary](session-summary/README.md) | 在对话右上角弹出可固定的摘要卡片：改动、子智能体、来源、计划、生成文件、后台任务、关联会话 | `dsh-session-summary` |
 | **会话搜索 · Session Search** | [session-search](session-search/README.md) | Cmd/Ctrl+F 搜索当前会话，Cmd/Ctrl+Shift+F 搜索会话标题与跨会话正文 | `dsh-session-search` |

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "全权限瘦身",
+    "description": "当会话的有效沙箱模式为 danger-full-access 且审批策略为 never 时，从 bash、pwsh、write、edit 面向模型的工具定义中去掉 sandbox_permissions 与 justification，不再向模型提供永远无法获批的升级入口。其他任何组合（包括无法确定时）保持原始定义。只改模型看到的工具 schema，不改审批、沙箱和执行；切换模式或策略后下一步的工具列表随之变化，提示词缓存会重新起一段。关闭插件即恢复原始 schema。"
+  }
+}

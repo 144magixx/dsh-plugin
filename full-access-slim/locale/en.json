@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Full access slim",
+    "description": "In a session whose effective sandbox mode is danger-full-access and whose approval policy is never, hides sandbox_permissions and justification from the model-facing definitions of bash, pwsh, write and edit, so the model is not offered an escalation that can never be granted. Every other combination, including an unknown one, keeps the stock definitions. It changes only the tool schema the model sees; approvals, sandboxing and execution are untouched. Switching the mode or policy changes the tool list on the next step, which starts a new prompt cache series once. Turning the plugin off restores the stock schema."
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: full-access-slim
+      name: dsh-full-access-slim
+      config: {}
